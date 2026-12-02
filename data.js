@@ -80,8 +80,8 @@ const SITE_DATA = {
          {
       date: "2026-12-01",
       time: "12:00",
-      title: "Paper Review",
-      summary: '',
+      title: "paper review",
+      summary: '<b>Second session of AI Clan</b>: <a href="https://www.linkedin.com/in/hamidreza-farhadipour-897aba284/" target="_blank"><b>Hamidreza Farhadipour</b></a> presented the paper <a href="https://www.jmlr.org/papers/volume25/23-0446/23-0446.pdf" target="_blank"><b>Data Thinning for Convolution-Closed Distributions</b></a>. <a href="https://github.com/AmiraliFirouzi/ai-clan/tree/main/Event%20files/2026-12-1" target="_blank">Slides, notes &amp; resources</a>',
     }
   ],
 };
